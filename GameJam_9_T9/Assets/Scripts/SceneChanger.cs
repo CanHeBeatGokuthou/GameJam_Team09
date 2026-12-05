@@ -10,6 +10,7 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private string gameOverScene = "GameOverScene";
     
     bool paused = false;
+    public static SceneChanger Instance;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
