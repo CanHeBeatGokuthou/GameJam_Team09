@@ -1,0 +1,64 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class SceneChanger : MonoBehaviour
+{
+    [SerializeField] private string pauseScene = "PauseMenu";
+    [SerializeField] private string gameScene = "GameScene";
+    [SerializeField] private string menuScene = "MenuScene";
+    [SerializeField] private string victoryScene = "VictoryScene";
+    [SerializeField] private string gameOverScene = "GameOverScene";
+    
+    bool paused = false;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (paused)
+            {
+                ResumeGame();
+            }
+            else
+            {
+                TriggerPause();
+            }
+        }
+    }
+
+    public void TriggerPause()
+    {
+        paused = !paused;
+        Time.timeScale = paused ? 0f : 1f;
+    }
+
+    public void ResumeGame()
+    {
+        paused = false;
+        Time.timeScale = 1f;
+        SceneManager.UnloadSceneAsync(pauseScene);
+    }
+    public void TriggerMainMenu()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(menuScene);
+    }
+
+    public void TriggerGameOver()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(victoryScene);
+    }
+
+    public void TriggerVictory()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(gameOverScene);
+    }
+}
