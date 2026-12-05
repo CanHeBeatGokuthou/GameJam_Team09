@@ -16,7 +16,17 @@ public class MenuManager : MonoBehaviour
 
     public void ResumeClicked()
     {
-        SceneManager.Instance
+        SceneChanger.Instance.ResumeGame();
+    }
+
+    public void MainMenuClicked()
+    {
+        SceneChanger.Instance.TriggerMainMenu();
+    }
+
+    public void PlayClicked(string sceneName)
+    {
+        SceneManager.LoadScene(sceneName);
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

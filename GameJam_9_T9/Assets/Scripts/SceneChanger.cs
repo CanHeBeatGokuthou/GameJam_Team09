@@ -10,7 +10,7 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private string gameOverScene = "GameOverScene";
     
     bool paused = false;
-    public static SceneChanger Instance;
+    public static SceneChanger Instance { get; private set; }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -31,6 +31,11 @@ public class SceneChanger : MonoBehaviour
                 TriggerPause();
             }
         }
+    }
+
+    private void Awake()
+    {
+        Instance = this;
     }
 
     public void TriggerPause()
