@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class Dialogue : MonoBehaviour
 {
     public TextMeshProUGUI textComponent;
     public string[] lines;
@@ -14,21 +14,31 @@ public class NewMonoBehaviourScript : MonoBehaviour
     public Transform choiceContainer;
     public GameObject choiceButtonPrefab;
     public DialogueChoice[] choices;
-    
+    public GameObject DialogueBox;
+    private static Dialogue activeDialogue;
+
 
     private int index;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    void OnMouseDown() {
+        if (DialogueBox.activeInHierarchy) return;
+        DialogueBox.SetActive(true);
+        activeDialogue = this;
+        StartDialogue();
+    }
     void Start()
     {
         textComponent.text = string.Empty;
-        StartDialogue();
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Mouse.current.leftButton.wasPressedThisFrame)
+        if (activeDialogue != this) return;
+
+        if (Mouse.current.leftButton.wasPressedThisFrame && DialogueBox.activeInHierarchy)
         {
             if (choiceContainer.childCount > 0) return;
 
@@ -65,16 +75,10 @@ public class NewMonoBehaviourScript : MonoBehaviour
             StopAllCoroutines();
             StartCoroutine(TypeLine());
 
-            foreach (DialogueChoice dialogueChoice in choices) {
-                if (dialogueChoice.dialogueIndex == index) {
-                    DisplayChoices(dialogueChoice);
-                    return;
-                }
-            }
-            
+            CheckForChoices();
         }
-        else { 
-            gameObject.SetActive(false);
+        else {
+            DialogueBox.SetActive(false);
             return;
         }
     }
@@ -99,11 +103,25 @@ public class NewMonoBehaviourScript : MonoBehaviour
         }
     }
 
+    void CheckForChoices()
+    {
+        foreach (DialogueChoice dialogueChoice in choices)
+        {
+            if (dialogueChoice.dialogueIndex == index)
+            {
+                DisplayChoices(dialogueChoice);
+                return;
+            }
+        }
+    }
+
     void ChooseOption(int nextIndex) {
         index = nextIndex;
         ClearChoices();
         StopAllCoroutines();
         StartCoroutine(TypeLine());
+
+        CheckForChoices();
     }
 }
 

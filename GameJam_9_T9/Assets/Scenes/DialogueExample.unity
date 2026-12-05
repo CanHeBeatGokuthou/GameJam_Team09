@@ -358,6 +358,37 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &282633509
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 282633510}
+  m_Layer: 0
+  m_Name: TestNPC
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &282633510
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282633509}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &368794447
 GameObject:
   m_ObjectHideFlags: 0
@@ -369,14 +400,13 @@ GameObject:
   - component: {fileID: 368794448}
   - component: {fileID: 368794451}
   - component: {fileID: 368794450}
-  - component: {fileID: 368794449}
   m_Layer: 5
   m_Name: DialogueBox
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &368794448
 RectTransform:
   m_ObjectHideFlags: 0
@@ -398,35 +428,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -325}
   m_SizeDelta: {x: 0, y: -650}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &368794449
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 368794447}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a7aea94d9a27e94582c9d47f4f8100a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  textComponent: {fileID: 51774742}
-  lines:
-  - Lorem ipsum blah blah blah
-  - Choose one of the options
-  - Option 1. Byeeeeeee
-  - Option 2 it is.
-  - Farewell.
-  endLines: 0000010001
-  textSpeed: 0
-  choiceContainer: {fileID: 1234126838}
-  choiceButtonPrefab: {fileID: 2814707632350357927, guid: f9f292c08bbb3a348bfd18565f2abcf9, type: 3}
-  choices:
-  - dialogueIndex: 1
-    choices:
-    - opt 1
-    - opt 2
-    nextDialogueIndexes: 0200000003000000
 --- !u!114 &368794450
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -557,6 +558,77 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &540222890
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.066
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.9945
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.31
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.31
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7218685019538960717, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9195618706462094519, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      propertyPath: m_Name
+      value: Square
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9195618706462094519, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1779910985}
+    - targetCorrespondingSourceObject: {fileID: 9195618706462094519, guid: 35b125220455dad48923f644368a88c1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1779910984}
+  m_SourcePrefab: {fileID: 100100000, guid: 35b125220455dad48923f644368a88c1, type: 3}
 --- !u!1 &676844940
 GameObject:
   m_ObjectHideFlags: 0
@@ -671,7 +743,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 500}
+  m_AnchoredPosition: {x: 0, y: 547}
   m_SizeDelta: {x: -800, y: -200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1234126839
@@ -738,6 +810,95 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!1 &1779910983 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9195618706462094519, guid: 35b125220455dad48923f644368a88c1, type: 3}
+  m_PrefabInstance: {fileID: 540222890}
+  m_PrefabAsset: {fileID: 0}
+--- !u!61 &1779910984
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1779910983}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!114 &1779910985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1779910983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a7aea94d9a27e94582c9d47f4f8100a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  textComponent: {fileID: 51774742}
+  lines:
+  - 'Bob: Hello sir, didn''t see you come in.'
+  - 'Bob: How are you feeling today?'
+  - 'Bob: Great to hear! I''m pretty happy to be here, so thank you for your hospitality. '
+  - 'Bob: It''s been a pleasure meating you, but I must head out now'
+  - 'Bob: Oh no! How so?'
+  - 'Bob: You should take some time off!'
+  - 'Bob: Well, it''s been a pleasure meating you, but I must head out now'
+  - 'Bob: AAAAAAAAAAAAAHHHHHHH *runs away*'
+  endLines: 0000000100000101
+  textSpeed: 0.03
+  choiceContainer: {fileID: 1234126838}
+  choiceButtonPrefab: {fileID: 2814707632350357927, guid: f9f292c08bbb3a348bfd18565f2abcf9, type: 3}
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - Im feeling fine, how about you?
+    - Pretty poorly, to be honest.
+    nextDialogueIndexes: 0200000004000000
+  - dialogueIndex: 4
+    choices:
+    - I'm just a tiny bit tired from work.
+    - I mean killing people is pretty exhausting.
+    nextDialogueIndexes: 0500000007000000
+  DialogueBox: {fileID: 368794447}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -745,3 +906,5 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 178988435}
   - {fileID: 676844943}
+  - {fileID: 282633510}
+  - {fileID: 540222890}
