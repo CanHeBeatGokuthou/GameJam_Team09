@@ -6,7 +6,7 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private string menuScene = "GameMenu";
     [SerializeField] private string gameOverScene = "GameOverScene";
     [SerializeField] private string room1Scene = "Room1_Scene";
-    [SerializeField] private string room2Scene = "Room_2Scene";
+    [SerializeField] private string room2Scene = "Room2_Scene";
     [SerializeField] private string outSideScene = "Outside_Scene";
 
     bool paused = false;

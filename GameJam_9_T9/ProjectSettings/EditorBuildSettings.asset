@@ -17,6 +17,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Outside_Scene.unity
     guid: e125ba75ceace804a9d4d3b443ecad48
+  - enabled: 1
+    path: Assets/Scenes/Room1_Scene.unity
+    guid: eb9fa23a24d93414bbee6d33adf038fe
+  - enabled: 1
+    path: Assets/Scenes/Room2_Scene.unity
+    guid: 897753c2246fb674f9667a666a08e0c3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
   m_UseUCBPForAssetBundles: 0
