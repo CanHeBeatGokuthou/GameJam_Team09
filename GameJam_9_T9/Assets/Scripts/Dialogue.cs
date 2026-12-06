@@ -26,7 +26,8 @@ public class Dialogue : MonoBehaviour
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
-    void OnMouseDown() {
+    void OnMouseDown()
+    {
         if (DialogueBox.activeInHierarchy) return;
         _soundSystem?.Play();
         if (Person == "Scientist")
@@ -35,11 +36,11 @@ public class Dialogue : MonoBehaviour
                 _soundSystem?.Play();
                 return;
             }
-        else if (Person == "Singer") if (Singer.dialogueExhausted) { return; }
-        else if (Person == "OldMan") if (OldMan.dialogueExhausted) { return; }
-        else if (Person == "Mafia") if (Mafia.dialogueExhausted) { return; }
-        else if (Person == "Drunk") if (Drunk.dialogueExhausted) { return; }
-        else Debug.Log("No such person found! Please check your spelling! (Trust unchanged)");
+            else if (Person == "Singer") if (Singer.dialogueExhausted) { return; }
+            else if (Person == "OldMan") if (OldMan.dialogueExhausted) { return; }
+            else if (Person == "Mafia") if (Mafia.dialogueExhausted) { return; }
+            else if (Person == "Drunk") if (Drunk.dialogueExhausted) { return; }
+            else Debug.Log("No such person found! Please check your spelling! (Trust unchanged)");
         DialogueBox.SetActive(true);
         activeDialogue = this;
         StartDialogue();
@@ -62,28 +63,33 @@ public class Dialogue : MonoBehaviour
             {
                 NextLine();
             }
-            else { 
+            else
+            {
                 StopAllCoroutines();
                 textComponent.text = lines[index];
             }
         }
     }
 
-    void StartDialogue() { 
+    void StartDialogue()
+    {
         index = 0;
         StopAllCoroutines();
         StartCoroutine(TypeLine());
     }
 
-    IEnumerator TypeLine() {
+    IEnumerator TypeLine()
+    {
         textComponent.text = string.Empty;
-        foreach (char c in lines[index].ToCharArray()) {
+        foreach (char c in lines[index].ToCharArray())
+        {
             textComponent.text += c;
             yield return new WaitForSeconds(textSpeed);
         }
     }
 
-    void NextLine() {
+    void NextLine()
+    {
         ClearChoices();
         if (!endLines[index])
         {
@@ -104,15 +110,18 @@ public class Dialogue : MonoBehaviour
 
             CheckForChoices();
         }
-        else {
+        else
+        {
             //Exit the dialogue box
             DialogueBox.SetActive(false);
             if (Person == "Scientist") Scientist.dialogueExhausted = true;
             else if (Person == "Singer") Singer.dialogueExhausted = true;
             else if (Person == "OldMan") OldMan.dialogueExhausted = true;
-            else if (Person == "Mafia") { Mafia.dialogueExhausted = true; 
-            OldMan.secondDialogueAvailable = true;
-            Scientist.secondDialogueAvailable = true;
+            else if (Person == "Mafia")
+            {
+                Mafia.dialogueExhausted = true;
+                OldMan.secondDialogueAvailable = true;
+                Scientist.secondDialogueAvailable = true;
             }
             else if (Person == "Drunk") Drunk.dialogueExhausted = true;
             else Debug.Log("No such person found! Please check your spelling! (Trust unchanged)");
@@ -123,11 +132,13 @@ public class Dialogue : MonoBehaviour
     }
 
 
-    public void ClearChoices() {
+    public void ClearChoices()
+    {
         foreach (Transform child in choiceContainer) Destroy(child.gameObject);
     }
 
-    public void CreateChoiceButton(string choiceText, UnityEngine.Events.UnityAction onclick) {
+    public void CreateChoiceButton(string choiceText, UnityEngine.Events.UnityAction onclick)
+    {
         GameObject choiceButton = Instantiate(choiceButtonPrefab, choiceContainer);
         choiceButton.GetComponentInChildren<TMP_Text>().text = choiceText;
         choiceButton.GetComponent<Button>().onClick.AddListener(onclick);
@@ -135,7 +146,8 @@ public class Dialogue : MonoBehaviour
 
 
 
-    void DisplayChoices(DialogueChoice choice) {
+    void DisplayChoices(DialogueChoice choice)
+    {
         //neither will this be pretty
         if (Person == "Scientist") trust = Scientist.trust;
         else if (Person == "Singer") trust = Singer.trust;
@@ -143,9 +155,10 @@ public class Dialogue : MonoBehaviour
         else if (Person == "Mafia") trust = Mafia.trust;
         else if (Person == "Drunk") trust = Drunk.trust;
 
-        for (int i = 0; i < choice.choices.Length; i++) { 
+        for (int i = 0; i < choice.choices.Length; i++)
+        {
             int nextIndex = choice.nextDialogueIndexes[i];
-            if ((choice.requirements[i] <= trust) || (choice.requirements[i]==0))   CreateChoiceButton(choice.choices[i], () => ChooseOption(nextIndex));
+            if ((choice.requirements[i] <= trust) || (choice.requirements[i] == 0)) CreateChoiceButton(choice.choices[i], () => ChooseOption(nextIndex));
         }
     }
 
@@ -153,15 +166,19 @@ public class Dialogue : MonoBehaviour
     {
         foreach (DialogueChoice dialogueChoice in choices)
         {
-            if (dialogueChoice.dialogueIndex == index)
+            foreach (int i in dialogueChoice.dialogueIndexes)
             {
-                DisplayChoices(dialogueChoice);
-                return;
+                if (index == i)
+                {
+                    DisplayChoices(dialogueChoice);
+                    return;
+                }
             }
         }
     }
 
-    void ChooseOption(int nextIndex) {
+    void ChooseOption(int nextIndex)
+    {
         index = nextIndex;
         if (trustGain[index] != 0)
         {
@@ -180,10 +197,12 @@ public class Dialogue : MonoBehaviour
     }
 }
 
+
 [System.Serializable]
 
-public class DialogueChoice {
-    public int dialogueIndex;
+public class DialogueChoice
+{
+    public int[] dialogueIndexes;
     public string[] choices;
     public int[] nextDialogueIndexes;
     public int[] requirements;
