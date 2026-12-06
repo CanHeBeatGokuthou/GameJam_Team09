@@ -757,6 +757,7 @@ GameObject:
   - component: {fileID: 1775177710}
   - component: {fileID: 1775177712}
   - component: {fileID: 1775177711}
+  - component: {fileID: 1775177713}
   m_Layer: 5
   m_Name: Old Guy
   m_TagString: Untagged
@@ -821,6 +822,115 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1775177709}
   m_CullTransparentMesh: 1
+--- !u!114 &1775177713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1775177709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a7aea94d9a27e94582c9d47f4f8100a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  textComponent: {fileID: 0}
+  lines:
+  - 
+  - 
+  - Hello Mr.
+  - 'Doing just fine middle aged man, doing just fine. '
+  - 'Still standing nice and strong! '
+  - Not really, he is in the mafia right?
+  - 'Not when it comes to those damn italians! I knew someone of his kind.His name
+    was Lorenzo. Lorenzo was known for stealing left and right! '
+  - 'For those Italian mafias it''s just a normal day. '
+  - "Do I think, do I think! It\u2019s clear as day. I saw him holding a bloody knife! "
+  - That goddamn Mafia boss, he was holding a bloody knife!
+  - 'Of course he did, with his trusted knife! '
+  - 'Yeah, the other day I was outside smoking my pipe and enjoying nature. Suddenly
+    a suspicious guy appeared and rang the main door. After a while someone opened
+    the door, and it was him! He had a bloody knife in his hand! '
+  - 'The other day I was having a fantastic time outside smoking on my lovely Pipe.
+    and I saw him opening the door for someone and there it was in his hand. The
+    knife was all red! '
+  - 'I was having the best time of my life the other day. Suddenly I set my sight
+    on a guy walking to the villa and ringing the door. Who would you say I saw open
+    the door? It was the mafia boss! with a knife covered completely in blood! '
+  - 'They had a quick chat and he invited him in quickly. He must have helped him
+    dump the body! '
+  - 'After a quick chat they went in. I bet they dumped the body together. Completely?
+    please carry on. '
+  - 'Completely! It was horrifying! Anyways they chatted a little and went in. I
+    am certain they got rid of the body together. '
+  - 'Unfortunately no, I was too afraid to investigate. This old timer would have
+    had no chance against them if they found out I uncovered their secret. '
+  - "I haven\u2019t. Do you think it\u2019s a good idea to spy on these maniacs?
+    They would spot me in an instant and I can\u2019t even imagine the horrifying
+    things they do to shut people up!"
+  - "Ummmm I haven\u2019t seen them. An old guy like me can\u2019t keep up with people
+    like him, you know. But I am certain of it, he called for his friend to get rid
+    of the body in an instant!"
+  - 
+  - 
+  - 
+  - 
+  - 
+  endLines: 00000000000000000000000000000000000000000000000000
+  trustGain: 
+  textSpeed: 0
+  choiceContainer: {fileID: 0}
+  choiceButtonPrefab: {fileID: 0}
+  choices:
+  - dialogueIndexes: 
+    choices: []
+    nextDialogueIndexes: 
+    requirements: 
+  - dialogueIndexes: 020000000300000004000000
+    choices:
+    - "It\u2019s tragic isn\u2019t it? "
+    - 'Truly an awful thing, what happened right? '
+    - "It\u2019s scary that death is always near. "
+    nextDialogueIndexes: 050000000600000007000000
+    requirements: 000000000000000000000000
+  - dialogueIndexes: 050000000600000007000000
+    choices:
+    - 'Oh, do you think the mafia boss did it? '
+    - 'Italians? What do you mean? '
+    - "Don\u2019t tell me you believe the big guy did it? "
+    nextDialogueIndexes: 08000000090000000a000000
+    requirements: 000000000000000000000000
+  - dialogueIndexes: 08000000090000000a000000
+    choices:
+    - 'A bloody knife? '
+    - A knife? What are you on about?
+    - 'How are you so certain? '
+    nextDialogueIndexes: 0b0000000c0000000d000000
+    requirements: 000000000000000000000000
+  - dialogueIndexes: 0b0000000c0000000d000000
+    choices:
+    - 'What then, what happened after that? '
+    - 'Go on I am hooked. '
+    - 'Completely? please carry on. '
+    nextDialogueIndexes: 0e0000000f00000010000000
+    requirements: 000000000000000000000000
+  - dialogueIndexes: 0e0000000f00000010000000
+    choices:
+    - 'What? Have you seen them dumping the body?  '
+    - "No, you can\u2019t be serious! You saw them dump the body? "
+    - 'You saw them? With the corpse? '
+    nextDialogueIndexes: 110000001200000013000000
+    requirements: 000000000000000000000000
+  - dialogueIndexes: 110000001200000013000000
+    choices:
+    - "You\u2019ve made your mind up, ey old timer. I\u2019ll catch up on you later. "
+    - "Really hating Italians ey old man, I\u2019ll come back to you  "
+    - "You are one confident man, I\u2019ll talk to you again Pops.  "
+    nextDialogueIndexes: 140000001500000016000000
+    requirements: 000000000000000000000000
+  DialogueBox: {fileID: 0}
+  Person: 
+  _soundSystem: {fileID: 0}
 --- !u!1 &1810937208
 GameObject:
   m_ObjectHideFlags: 0
