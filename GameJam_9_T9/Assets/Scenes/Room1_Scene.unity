@@ -646,7 +646,6 @@ GameObject:
   - component: {fileID: 1212091710}
   - component: {fileID: 1212091709}
   - component: {fileID: 1212091708}
-  - component: {fileID: 1212091707}
   m_Layer: 5
   m_Name: Bobby
   m_TagString: Untagged
@@ -673,29 +672,6 @@ RectTransform:
   m_AnchoredPosition: {x: -499, y: -127}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1212091707
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1212091705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a7aea94d9a27e94582c9d47f4f8100a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
-  textComponent: {fileID: 0}
-  lines: []
-  endLines: 
-  trustGain: 
-  textSpeed: 0
-  choiceContainer: {fileID: 0}
-  choiceButtonPrefab: {fileID: 0}
-  choices: []
-  DialogueBox: {fileID: 0}
-  Person: 
-  _soundSystem: {fileID: 0}
 --- !u!114 &1212091708
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -709,7 +685,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   textComponent: {fileID: 0}
-  lines: []
+  lines:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   endLines: 
   trustGain: 
   textSpeed: 0
@@ -826,13 +815,62 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   textComponent: {fileID: 0}
-  lines: []
+  lines:
+  - 
+  - 'Good to me? Perhaps, but to your victim? Not so great '
+  - Killer
+  - 'Good and alive, not thanks to you '
+  - "I\u2019m a woman of science, I don\u2019t JUMP INTO ASSUMPTIONS, I trust what
+    I see with my own eyes. "
+  - "That\u2019s true, and I also have high hopes to see you on electric chair "
+  - 'God had nothing to do with what you did to this poor man, under your nose '
+  - " know when I\u2019m being made into a fool dear sir, I\u2019m not some drunk
+    who believes in everything I\u2019m being told for a bottle of vodka, now please
+    let me enjoy some time without you sir. Go harass maybe this drunk hobo instead
+    of me  "
+  - "I\u2019m afraid there was no later for this man dear sir, Now excuse me I have
+    to make sure I will live to see tomorrow, maybe talk to this drunk to behave
+    himself?  I assure you, lady, that I was just talking to that man about his room
+    service. Was it sufficient enough or not? "
+  - "Perhaps you're telling me the truth, but then again, I can\u2019t arise people
+    from the dead and ask them personally about some stuff. Nevertheless please leave
+    me now alone or are you too desperate for the next victim?Iif so, go talk maybe
+    to this drunk excuse of a man"
+  - I said to leave me alone, or I was not clear the first time?
+  - I said to leave me alone, or I was not clear the first time?
+  - I said to leave me alone, or I was not clear the first time?
   endLines: 
   trustGain: 
   textSpeed: 0
   choiceContainer: {fileID: 0}
   choiceButtonPrefab: {fileID: 0}
-  choices: []
+  choices:
+  - dialogueIndexes: 
+    choices: []
+    nextDialogueIndexes: 
+    requirements: 
+  - dialogueIndexes: 020000000300000004000000
+    choices:
+    - 'Dear Madam, let not jump into assumption, as all of you, I''m truly shocked
+      about what happened. '
+    - 'I see high sprites as if nothing happened '
+    - 'Thank god to that, truly what an awful event, under my own nose  '
+    nextDialogueIndexes: 050000000600000007000000
+    requirements: 000000000000000000000000
+  - dialogueIndexes: 050000000600000007000000
+    choices:
+    - "So you surely know that somethings, don\u2019t appear as they do when we take
+      a closer  look "
+    - "Jokes aside, I don\u2019t know what you think you saw on that day, but let
+      me assure you that it had nothing to do with what happened to that man later "
+    - I assure you, lady, that I was just talking to that man about his room service.
+      Was it sufficient enough or not?
+    nextDialogueIndexes: 08000000090000000a000000
+    requirements: 000000000000000000000000
+  - dialogueIndexes: 
+    choices: []
+    nextDialogueIndexes: 
+    requirements: 
   DialogueBox: {fileID: 0}
   Person: 
   _soundSystem: {fileID: 0}
