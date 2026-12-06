@@ -18,6 +18,7 @@ public class Dialogue : MonoBehaviour
     public GameObject DialogueBox;
     public string Person;
     private static Dialogue activeDialogue;
+    [SerializeField] private SoundSystem _soundSystem;
 
 
     private int trust;
@@ -27,7 +28,13 @@ public class Dialogue : MonoBehaviour
 
     void OnMouseDown() {
         if (DialogueBox.activeInHierarchy) return;
-        if (Person == "Scientist") if (Scientist.dialogueExhausted) { return; }
+        _soundSystem?.Play();
+        if (Person == "Scientist")
+            if (Scientist.dialogueExhausted)
+            {
+                _soundSystem?.Play();
+                return;
+            }
         else if (Person == "Singer") if (Singer.dialogueExhausted) { return; }
         else if (Person == "OldMan") if (OldMan.dialogueExhausted) { return; }
         else if (Person == "Mafia") if (Mafia.dialogueExhausted) { return; }
