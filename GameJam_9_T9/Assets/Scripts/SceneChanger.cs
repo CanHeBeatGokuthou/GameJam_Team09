@@ -5,6 +5,7 @@ public class SceneChanger : MonoBehaviour
 {
     [SerializeField] private string menuScene = "GameMenu";
     [SerializeField] private string gameOverScene = "GameOverScene";
+    [SerializeField] private string openingScene = "Opening";
     [SerializeField] private string room1Scene = "Room1_Scene";
     [SerializeField] private string room2Scene = "Room2_Scene";
     [SerializeField] private string outSideScene = "Outside_Scene";
@@ -31,7 +32,9 @@ public class SceneChanger : MonoBehaviour
         Debug.Log($"Current: '{current}' | Target: '{targetScene}' | Expected Outside: '{outSideScene}' | Expected Room1: '{room1Scene}'");
 
         bool allowed =
-            (current == room1Scene && (targetScene == room2Scene || targetScene == outSideScene)) ||
+            (current == openingScene && targetScene == room1Scene)||
+            (current == room1Scene && 
+             (targetScene == room2Scene || targetScene == outSideScene)) ||
             (current == room2Scene && targetScene == room1Scene) ||
             (current == outSideScene && targetScene == room1Scene);
 

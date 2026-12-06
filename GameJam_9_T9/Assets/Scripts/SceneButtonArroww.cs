@@ -5,6 +5,7 @@ public class SceneButtonArroww : MonoBehaviour
 {
     public enum Destinations
     {
+        Opening,
         Room1,
         Room2,
         Outside
@@ -26,6 +27,7 @@ public class SceneButtonArroww : MonoBehaviour
     {
         switch (destination)
         {
+            case Destinations.Opening:
             case Destinations.Room1:
                 SceneChanger.Instance.GoToRoom1();
                 break;
