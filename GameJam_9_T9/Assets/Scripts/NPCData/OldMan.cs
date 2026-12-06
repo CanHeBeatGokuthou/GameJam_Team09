@@ -1,0 +1,8 @@
+using System.Security;
+using UnityEngine;
+
+public class OldMan : MonoBehaviour
+{
+    public static int trust = 100;
+    public static int requiredTrust = 100;
+}

@@ -10,14 +10,17 @@ public class Dialogue : MonoBehaviour
     public TextMeshProUGUI textComponent;
     public string[] lines;
     public bool[] endLines;
+    public int[] trustGain;
     public float textSpeed;
     public Transform choiceContainer;
     public GameObject choiceButtonPrefab;
     public DialogueChoice[] choices;
     public GameObject DialogueBox;
+    public string Person;
     private static Dialogue activeDialogue;
 
 
+    private int trust;
     private int index;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -72,6 +75,17 @@ public class Dialogue : MonoBehaviour
         if (!endLines[index])
         {
             index++;
+            if (trustGain[index] != 0)
+            {
+                //this won't be pretty
+                if (Person == "Scientist") Scientist.trust += trustGain[index];
+                else if (Person == "Singer") Singer.trust += trustGain[index];
+                else if (Person == "OldMan") OldMan.trust += trustGain[index];
+                else if (Person == "Mafia") Mafia.trust += trustGain[index];
+                else if (Person == "Drunk") Drunk.trust += trustGain[index];
+                else Debug.Log("No such person found! Please check your spelling! (Trust unchanged)");
+            }
+
             StopAllCoroutines();
             StartCoroutine(TypeLine());
 
@@ -97,9 +111,16 @@ public class Dialogue : MonoBehaviour
 
 
     void DisplayChoices(DialogueChoice choice) {
+        //neither will this be pretty
+        if (Person == "Scientist") trust = Scientist.trust;
+        else if (Person == "Singer") trust = Singer.trust;
+        else if (Person == "OldMan") trust = OldMan.trust;
+        else if (Person == "Mafia") trust = Mafia.trust;
+        else if (Person == "Drunk") trust = Drunk.trust;
+
         for (int i = 0; i < choice.choices.Length; i++) { 
             int nextIndex = choice.nextDialogueIndexes[i];
-            CreateChoiceButton(choice.choices[i], () => ChooseOption(nextIndex));
+            if ((choice.requirements[i] <= trust) || (choice.requirements[i]==0))   CreateChoiceButton(choice.choices[i], () => ChooseOption(nextIndex));
         }
     }
 
@@ -117,6 +138,15 @@ public class Dialogue : MonoBehaviour
 
     void ChooseOption(int nextIndex) {
         index = nextIndex;
+        if (trustGain[index] != 0)
+        {
+            if (Person == "Scientist") Scientist.trust += trustGain[index];
+            else if (Person == "Singer") Singer.trust += trustGain[index];
+            else if (Person == "OldMan") OldMan.trust += trustGain[index];
+            else if (Person == "Mafia") Mafia.trust += trustGain[index];
+            else if (Person == "Drunk") Drunk.trust += trustGain[index];
+            else Debug.Log("No such person found! Please check your spelling! (Trust unchanged)");
+        }
         ClearChoices();
         StopAllCoroutines();
         StartCoroutine(TypeLine());
@@ -131,4 +161,5 @@ public class DialogueChoice {
     public int dialogueIndex;
     public string[] choices;
     public int[] nextDialogueIndexes;
+    public int[] requirements;
 }
