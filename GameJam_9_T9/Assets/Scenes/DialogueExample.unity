@@ -973,11 +973,13 @@ MonoBehaviour:
   - 'Not Bob: Talk to the other guy'
   - 'Not bob: No, really'
   endLines: 0001
+  trustGain: 
   textSpeed: 0.03
   choiceContainer: {fileID: 1234126838}
   choiceButtonPrefab: {fileID: 2814707632350357927, guid: f9f292c08bbb3a348bfd18565f2abcf9, type: 3}
   choices: []
   DialogueBox: {fileID: 368794447}
+  Person: 
 --- !u!1 &1779910983 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9195618706462094519, guid: 35b125220455dad48923f644368a88c1, type: 3}
@@ -1052,6 +1054,7 @@ MonoBehaviour:
   - 'Bob: Well, it''s been a pleasure meating you, but I must head out now'
   - 'Bob: AAAAAAAAAAAAAHHHHHHH *runs away*'
   endLines: 0000000100000101
+  trustGain: 0a0000000a00000000000000000000000a000000000000000000000000000000
   textSpeed: 0.03
   choiceContainer: {fileID: 1234126838}
   choiceButtonPrefab: {fileID: 2814707632350357927, guid: f9f292c08bbb3a348bfd18565f2abcf9, type: 3}
@@ -1061,12 +1064,15 @@ MonoBehaviour:
     - Im feeling fine, how about you?
     - Pretty poorly, to be honest.
     nextDialogueIndexes: 0200000004000000
+    requirements: 0000000000000000
   - dialogueIndex: 4
     choices:
     - I'm just a tiny bit tired from work.
     - I mean killing people is pretty exhausting.
     nextDialogueIndexes: 0500000007000000
+    requirements: 0000000001000000
   DialogueBox: {fileID: 368794447}
+  Person: Scientist
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
