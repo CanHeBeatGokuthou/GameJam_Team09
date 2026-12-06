@@ -445,15 +445,19 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Your name is Douglas Murphy. \n\nYou are a middle aged guy, 38 yo to be
-    precise. \n\nYou invite people over to your luxury villa from time to time. \n\nYou
-    also dabble on a bit of killing as a side hobby. \n\nYou have been doing this
-    for some time and you actually got really good with executing and hiding it.
-    \n\nYou really like the idea of people having no clue about your secret identity.
-    \n\nThis time though, you messed up and ended up having a really bad job with
-    the murder. \n\nThe guests in your house are suspecting you this time. \n\nAnd
-    they have really strong reasons to do so. \n\nPersuade them so they think otherwise
-    or make them stay silent."
+  m_text: "Once there was a man called Douglas Murphy.\r\n\r\nHe found joy in inviting
+    people over to his luxury villa from time to time.\r\n\r\nBut there was a twist
+    with this Douglas Murphy.\r\n\r\nOur middle aged man had a strange hobby of killing
+    people. In his villa to be exact. He saw it as his canvas, his playground.\r\n\r\nFor
+    quite some time things were going on pretty well for Douglas.\r\n\r\nHe would
+    always figure out a way to evade suspicion.\r\n\r\nThat night however was a huge
+    hiccup for our Douglas Murphy.\r\n\r\nMr. Du Bois, his next victim, turned out
+    to be quite skilled with slipping through the cracks.\r\n\r\nHe nearly escaped
+    poor Du Bois, but our Douglas still found a way to finish the job\r\n\r\nBut
+    this time, he wasn't as meticulous as he always was.\r\n\r\nWhich meant he left
+    evidence behind. Which only meant trouble for our Douglas.\r\n\r\nHe had to persuade
+    others staying in his Villa now\r\n\r\nHe had to make them believe that he wasn\u2019t
+    behind the killing of Mr. Du Bois.\r\nhem stay silent."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -533,6 +537,135 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1177260279}
   m_CullTransparentMesh: 1
+--- !u!1 &1415786786
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1415786788}
+  - component: {fileID: 1415786787}
+  m_Layer: 0
+  m_Name: Audio Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1415786787
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1415786786}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: eac1c132189298e44a4558b38684f74c, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.257
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 1
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1415786788
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1415786786}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1826.3495, y: -829.0091, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2123670286
 GameObject:
   m_ObjectHideFlags: 0
@@ -643,3 +776,4 @@ SceneRoots:
   - {fileID: 928638190}
   - {fileID: 2123670290}
   - {fileID: 544054544}
+  - {fileID: 1415786788}
