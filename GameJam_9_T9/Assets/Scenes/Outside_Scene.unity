@@ -882,9 +882,12 @@ MonoBehaviour:
   choiceContainer: {fileID: 0}
   choiceButtonPrefab: {fileID: 0}
   choices:
-  - dialogueIndexes: 
-    choices: []
-    nextDialogueIndexes: 
+  - dialogueIndexes: 01000000
+    choices:
+    - Hello Pops
+    - How are you doing Mr. Wise guy
+    - Old man, you are still standing eh?
+    nextDialogueIndexes: 020000000300000004000000
     requirements: 
   - dialogueIndexes: 020000000300000004000000
     choices:
