@@ -10,7 +10,10 @@ public class SceneButtonArroww : MonoBehaviour
         Room2,
         Outside
     }
+
     private Button button;
+
+    [SerializeField] private Destinations destination = Destinations.Room1;
 
     private void Awake()
     {
@@ -21,10 +24,9 @@ public class SceneButtonArroww : MonoBehaviour
         }
     }
 
-    [SerializeField] private Destinations destination = Destinations.Room1;
-
     public void OnArrowClicked()
     {
+
         switch (destination)
         {
             case Destinations.Opening:
@@ -39,5 +41,4 @@ public class SceneButtonArroww : MonoBehaviour
                 break;
         }
     }
-    
 }

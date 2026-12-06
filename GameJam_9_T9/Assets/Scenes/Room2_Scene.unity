@@ -752,7 +752,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9fe7d9bcbaf5c694fa0ce43274343e85, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneButtonArroww
-  destination: 0
+  destination: 1
 --- !u!1 &1031227350
 GameObject:
   m_ObjectHideFlags: 0

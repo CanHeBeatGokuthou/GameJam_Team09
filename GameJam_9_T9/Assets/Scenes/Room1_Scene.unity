@@ -541,7 +541,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9fe7d9bcbaf5c694fa0ce43274343e85, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneButtonArroww
-  destination: 2
+  destination: 3
 --- !u!1 &1205009932
 GameObject:
   m_ObjectHideFlags: 0
@@ -1082,7 +1082,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9fe7d9bcbaf5c694fa0ce43274343e85, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneButtonArroww
-  destination: 1
+  destination: 2
 --- !u!1 &1760347981
 GameObject:
   m_ObjectHideFlags: 0
@@ -1296,6 +1296,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
   menuScene: GameMenu
   gameOverScene: GameOverScene
+  openingScene: Opening
   room1Scene: Room1_Scene
   room2Scene: Room2_Scene
   outSideScene: Outside_Scene
