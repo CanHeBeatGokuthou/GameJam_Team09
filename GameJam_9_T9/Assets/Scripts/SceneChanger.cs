@@ -8,7 +8,10 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private string menuScene = "MenuScene";
     [SerializeField] private string victoryScene = "VictoryScene";
     [SerializeField] private string gameOverScene = "GameOverScene";
-    
+    [SerializeField] private string room1Scene = "Room1Scene";
+    [SerializeField] private string room2Scene = "Room2Scene";
+    [SerializeField] private string OutSideScene = "OutSideScene";
+
     bool paused = false;
     public static SceneChanger Instance { get; private set; }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -67,4 +70,5 @@ public class SceneChanger : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene(gameOverScene);
     }
+    
 }
