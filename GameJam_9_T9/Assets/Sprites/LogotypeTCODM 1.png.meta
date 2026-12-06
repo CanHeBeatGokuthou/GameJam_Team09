@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 224a957c761508a4daad539d748b4633
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6199881813780972398
+    second: LogotypeTCODM 1_0
+  - first:
+      213: -1381812881927771914
+    second: LogotypeTCODM 1_1
+  - first:
+      213: -2258122391350107475
+    second: LogotypeTCODM 1_2
+  - first:
+      213: -4688865519915076162
+    second: LogotypeTCODM 1_3
+  - first:
+      213: -4308423249031020127
+    second: LogotypeTCODM 1_4
+  - first:
+      213: -5900327103478318139
+    second: LogotypeTCODM 1_5
+  - first:
+      213: 4740704430413783517
+    second: LogotypeTCODM 1_6
+  - first:
+      213: -58791819140011783
+    second: LogotypeTCODM 1_7
+  - first:
+      213: -6351871183300438103
+    second: LogotypeTCODM 1_8
+  - first:
+      213: -593359506299028238
+    second: LogotypeTCODM 1_9
+  - first:
+      213: -8566196535218695358
+    second: LogotypeTCODM 1_10
+  - first:
+      213: -9142343942623064056
+    second: LogotypeTCODM 1_11
+  - first:
+      213: -8178117940324779650
+    second: LogotypeTCODM 1_12
+  - first:
+      213: -4868206755565714865
+    second: LogotypeTCODM 1_13
+  - first:
+      213: 3814198949635804891
+    second: LogotypeTCODM 1_14
+  - first:
+      213: -7969392223657707732
+    second: LogotypeTCODM 1_15
+  - first:
+      213: 7337823580745394654
+    second: LogotypeTCODM 1_16
+  - first:
+      213: 7450328646839269256
+    second: LogotypeTCODM 1_17
+  - first:
+      213: -7886376065097624179
+    second: LogotypeTCODM 1_18
+  - first:
+      213: 4673403756587692896
+    second: LogotypeTCODM 1_19
+  - first:
+      213: -7839280796152277263
+    second: LogotypeTCODM 1_20
+  - first:
+      213: -8751661527272738791
+    second: LogotypeTCODM 1_21
+  - first:
+      213: -1385256480831321756
+    second: LogotypeTCODM 1_22
+  - first:
+      213: 6659709216202185761
+    second: LogotypeTCODM 1_23
+  - first:
+      213: -9169271405702929230
+    second: LogotypeTCODM 1_24
+  - first:
+      213: 1887849806203681865
+    second: LogotypeTCODM 1_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_0
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 172
+        width: 144
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c3e28b65895f9a0800000000000000
+      internalID: -6199881813780972398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 276
+        width: 81
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8e2aa4180d2dce0800000000000000
+      internalID: -1381812881927771914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_2
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 276
+        width: 61
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2a83c26a989a0e0800000000000000
+      internalID: -2258122391350107475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_3
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 276
+        width: 66
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb572edf6adcdeeb0800000000000000
+      internalID: -4688865519915076162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_4
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 276
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1c87bc1e76534c0800000000000000
+      internalID: -4308423249031020127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_5
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 269
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbb09ab2c3dd1ea0800000000000000
+      internalID: -5900327103478318139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_6
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 173
+        width: 55
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd12fe7ef8d5ac140800000000000000
+      internalID: 4740704430413783517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_7
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 174
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8e578e6212f2ff0800000000000000
+      internalID: -58791819140011783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_8
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 171
+        width: 117
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7565cffce99d7a0800000000000000
+      internalID: -6351871183300438103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_9
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 144
+        width: 100
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcf1fa3ca6f3c7f0800000000000000
+      internalID: -593359506299028238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_10
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 172
+        width: 101
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2439b1a03a1ce1980800000000000000
+      internalID: -8566196535218695358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_11
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 171
+        width: 70
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80012855f9edf1180800000000000000
+      internalID: -9142343942623064056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_12
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 230
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7931b3101d718e80800000000000000
+      internalID: -8178117940324779650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 32
+        width: 428
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f424959afb7a07cb0800000000000000
+      internalID: -4868206755565714865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_14
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 32
+        width: 83
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdec5b77cb1cee430800000000000000
+      internalID: 3814198949635804891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_15
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 137
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c273f190ff7076190800000000000000
+      internalID: -7969392223657707732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_16
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 32
+        width: 96
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed960d25baf25d560800000000000000
+      internalID: 7337823580745394654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 104
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88775c64e62e46760800000000000000
+      internalID: 7450328646839269256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_18
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 88
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8596baa0c6fd8290800000000000000
+      internalID: -7886376065097624179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_19
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 31
+        width: 117
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063b263b4f34bd040800000000000000
+      internalID: 4673403756587692896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_20
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 33
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f65dc276a7453390800000000000000
+      internalID: -7839280796152277263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_21
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 0
+        width: 114
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910b470953adb8680800000000000000
+      internalID: -8751661527272738791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_22
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 34
+        width: 46
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469cd31f19496cce0800000000000000
+      internalID: -1385256480831321756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_23
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 0
+        width: 91
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c502b5f3a0c6c50800000000000000
+      internalID: 6659709216202185761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 82
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b42ee5cc3430c080800000000000000
+      internalID: -9169271405702929230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogotypeTCODM 1_25
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 28
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c7f00856df23a10800000000000000
+      internalID: 1887849806203681865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LogotypeTCODM 1_0: -6199881813780972398
+      LogotypeTCODM 1_1: -1381812881927771914
+      LogotypeTCODM 1_10: -8566196535218695358
+      LogotypeTCODM 1_11: -9142343942623064056
+      LogotypeTCODM 1_12: -8178117940324779650
+      LogotypeTCODM 1_13: -4868206755565714865
+      LogotypeTCODM 1_14: 3814198949635804891
+      LogotypeTCODM 1_15: -7969392223657707732
+      LogotypeTCODM 1_16: 7337823580745394654
+      LogotypeTCODM 1_17: 7450328646839269256
+      LogotypeTCODM 1_18: -7886376065097624179
+      LogotypeTCODM 1_19: 4673403756587692896
+      LogotypeTCODM 1_2: -2258122391350107475
+      LogotypeTCODM 1_20: -7839280796152277263
+      LogotypeTCODM 1_21: -8751661527272738791
+      LogotypeTCODM 1_22: -1385256480831321756
+      LogotypeTCODM 1_23: 6659709216202185761
+      LogotypeTCODM 1_24: -9169271405702929230
+      LogotypeTCODM 1_25: 1887849806203681865
+      LogotypeTCODM 1_3: -4688865519915076162
+      LogotypeTCODM 1_4: -4308423249031020127
+      LogotypeTCODM 1_5: -5900327103478318139
+      LogotypeTCODM 1_6: 4740704430413783517
+      LogotypeTCODM 1_7: -58791819140011783
+      LogotypeTCODM 1_8: -6351871183300438103
+      LogotypeTCODM 1_9: -593359506299028238
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

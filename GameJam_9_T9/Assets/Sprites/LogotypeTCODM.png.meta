@@ -1,0 +1,243 @@
+fileFormatVersion: 2
+guid: 320c93abe6f69b946b4bce62f4e0308b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1247242621145851922
+    second: LogotypeTCODM_0
+  - first:
+      213: -4984757936835354919
+    second: LogotypeTCODM_1
+  - first:
+      213: 1973432059871624766
+    second: LogotypeTCODM_2
+  - first:
+      213: -5489933860922435283
+    second: LogotypeTCODM_3
+  - first:
+      213: 5130347405515802048
+    second: LogotypeTCODM_4
+  - first:
+      213: 1016291763221140450
+    second: LogotypeTCODM_5
+  - first:
+      213: -8934240083186429003
+    second: LogotypeTCODM_6
+  - first:
+      213: -7904167084549441859
+    second: LogotypeTCODM_7
+  - first:
+      213: -4512884958998328217
+    second: LogotypeTCODM_8
+  - first:
+      213: 3709907003795183352
+    second: LogotypeTCODM_9
+  - first:
+      213: -5707256471206053189
+    second: LogotypeTCODM_10
+  - first:
+      213: 5832258803555030834
+    second: LogotypeTCODM_11
+  - first:
+      213: 6829278720835668552
+    second: LogotypeTCODM_12
+  - first:
+      213: -426579099050913193
+    second: LogotypeTCODM_13
+  - first:
+      213: 6420709126547618282
+    second: LogotypeTCODM_14
+  - first:
+      213: 7938672942782300424
+    second: LogotypeTCODM_15
+  - first:
+      213: -8570196175263911102
+    second: LogotypeTCODM_16
+  - first:
+      213: 1664050645922785963
+    second: LogotypeTCODM_17
+  - first:
+      213: 289747598994165742
+    second: LogotypeTCODM_18
+  - first:
+      213: -8069851976750744675
+    second: LogotypeTCODM_19
+  - first:
+      213: 8609865162224240569
+    second: LogotypeTCODM_20
+  - first:
+      213: -5168806582675907818
+    second: LogotypeTCODM_21
+  - first:
+      213: 823047369496922604
+    second: LogotypeTCODM_22
+  - first:
+      213: -3575551990892077248
+    second: LogotypeTCODM_23
+  - first:
+      213: -3152121005268336778
+    second: LogotypeTCODM_24
+  - first:
+      213: 4839580771873751419
+    second: LogotypeTCODM_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LogotypeTCODM_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1026
+        height: 318
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefc198f7e3650400800000000000000
+      internalID: 289747598994165742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 29e85f79883558a4a9a955848373708d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LogotypeTCODM_0: -1247242621145851922
+      LogotypeTCODM_1: -4984757936835354919
+      LogotypeTCODM_10: -5707256471206053189
+      LogotypeTCODM_11: 5832258803555030834
+      LogotypeTCODM_12: 6829278720835668552
+      LogotypeTCODM_13: -426579099050913193
+      LogotypeTCODM_14: 6420709126547618282
+      LogotypeTCODM_15: 7938672942782300424
+      LogotypeTCODM_16: -8570196175263911102
+      LogotypeTCODM_17: 1664050645922785963
+      LogotypeTCODM_18: 289747598994165742
+      LogotypeTCODM_19: -8069851976750744675
+      LogotypeTCODM_2: 1973432059871624766
+      LogotypeTCODM_20: 8609865162224240569
+      LogotypeTCODM_21: -5168806582675907818
+      LogotypeTCODM_22: 823047369496922604
+      LogotypeTCODM_23: -3575551990892077248
+      LogotypeTCODM_24: -3152121005268336778
+      LogotypeTCODM_25: 4839580771873751419
+      LogotypeTCODM_3: -5489933860922435283
+      LogotypeTCODM_4: 5130347405515802048
+      LogotypeTCODM_5: 1016291763221140450
+      LogotypeTCODM_6: -8934240083186429003
+      LogotypeTCODM_7: -7904167084549441859
+      LogotypeTCODM_8: -4512884958998328217
+      LogotypeTCODM_9: 3709907003795183352
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
