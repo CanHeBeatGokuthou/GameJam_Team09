@@ -7,7 +7,7 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private string gameOverScene = "GameOverScene";
     [SerializeField] private string room1Scene = "Room1Scene";
     [SerializeField] private string room2Scene = "Room2Scene";
-    [SerializeField] private string OutSideScene = "OutSideScene";
+    [SerializeField] private string outSideScene = "OutSideScene";
 
     bool paused = false;
     public static SceneChanger Instance { get; private set; }
@@ -24,26 +24,37 @@ public class SceneChanger : MonoBehaviour
     {
         Instance = this;
     }
-
     
-
-    
-    public void TriggerMainMenu()
+    public void GoToScene(string targetScene)
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene(menuScene);
+        string current = SceneManager.GetActiveScene().name;
+
+        bool allowed =
+            (current == room1Scene && (targetScene == room2Scene || targetScene == outSideScene)) ||
+            (current == room2Scene && targetScene == room1Scene) ||
+            (current == outSideScene && targetScene == room1Scene);
+
+        if (!allowed)
+        {
+            Debug.LogWarning($"Cannot go from {current} to {targetScene}");
+            return;
+        }
+
+        LoadScene(targetScene);
     }
 
-    public void TriggerGameOver()
-    {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene(gameOverScene);
-    }
+    public void GoToRoom1() => GoToScene(room1Scene);
+    public void GoToRoom2() => GoToScene(room2Scene);
+    public void GoToOutside() => GoToScene(outSideScene);
 
-    public void TriggerVictory()
+    public void TriggerMainMenu() => LoadScene(menuScene);
+    public void TriggerGameOver() => LoadScene(gameOverScene);
+    public void TriggerVictory() => LoadScene(gameOverScene);
+
+    private void LoadScene(string sceneName)
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(gameOverScene);
+        SceneManager.LoadScene(sceneName);
     }
     
 }
