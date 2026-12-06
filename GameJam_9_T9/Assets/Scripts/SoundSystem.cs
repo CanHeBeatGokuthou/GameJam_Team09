@@ -1,10 +1,11 @@
+using System;
 using UnityEngine;
 
-public class SoundSystem : MonoBehaviour
+public class SoundSystem
 {
     [SerializeField] private AudioSource _audioClip;
     
-    public virtual void Start()
+    public virtual void Play()
     {
         _audioClip.Play();
     }

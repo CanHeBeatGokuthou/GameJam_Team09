@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using DefaultNamespace;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -16,13 +17,15 @@ public class Dialogue : MonoBehaviour
     public DialogueChoice[] choices;
     public GameObject DialogueBox;
     private static Dialogue activeDialogue;
-
+    private NPC _npc;
+    private SoundSystem _soundSystem;
 
     private int index;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     void OnMouseDown() {
+            _soundSystem.Play();
         if (DialogueBox.activeInHierarchy) return;
         DialogueBox.SetActive(true);
         activeDialogue = this;
