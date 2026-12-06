@@ -14,10 +14,7 @@ public class MenuManager : MonoBehaviour
         Application.Quit();
     }
 
-    public void ResumeClicked()
-    {
-        SceneChanger.Instance.ResumeGame();
-    }
+    
 
     public void MainMenuClicked()
     {

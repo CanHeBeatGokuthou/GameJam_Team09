@@ -225,7 +225,7 @@ RectTransform:
   m_GameObject: {fileID: 576008764}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 35.24, y: 11.8, z: 1}
+  m_LocalScale: {x: 19.734402, y: 10.856, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2123670290}
@@ -255,7 +255,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3213417607469365114, guid: 763477e5f0d076e4ea08adf86c5bd73c, type: 3}
+  m_Sprite: {fileID: 309542065695548546, guid: 93f438fdcf43a9545926e2ab5003d67b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -459,15 +459,15 @@ MonoBehaviour:
     others staying in his Villa now\r\n\r\nHe had to make them believe that he wasn\u2019t
     behind the killing of Mr. Du Bois.\r\nMake them stay silent."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f991f31397d25f6419b26edf20222bc6, type: 2}
+  m_sharedMaterial: {fileID: 6358797280409897392, guid: f991f31397d25f6419b26edf20222bc6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4280953530
+  m_fontColor: {r: 0.7283019, g: 0.1635243, b: 0.1635243, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

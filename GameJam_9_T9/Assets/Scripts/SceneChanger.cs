@@ -3,10 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class SceneChanger : MonoBehaviour
 {
-    [SerializeField] private string pauseScene = "PauseMenu";
-    [SerializeField] private string gameScene = "GameScene";
-    [SerializeField] private string menuScene = "MenuScene";
-    [SerializeField] private string victoryScene = "VictoryScene";
+    [SerializeField] private string menuScene = "GameMenu";
     [SerializeField] private string gameOverScene = "GameOverScene";
     [SerializeField] private string room1Scene = "Room1Scene";
     [SerializeField] private string room2Scene = "Room2Scene";
@@ -21,38 +18,16 @@ public class SceneChanger : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            if (paused)
-            {
-                ResumeGame();
-            }
-            else
-            {
-                TriggerPause();
-            }
-        }
-    }
+    
 
     private void Awake()
     {
         Instance = this;
     }
 
-    public void TriggerPause()
-    {
-        paused = !paused;
-        Time.timeScale = paused ? 0f : 1f;
-    }
+    
 
-    public void ResumeGame()
-    {
-        paused = false;
-        Time.timeScale = 1f;
-        SceneManager.UnloadSceneAsync(pauseScene);
-    }
+    
     public void TriggerMainMenu()
     {
         Time.timeScale = 1f;
@@ -62,7 +37,7 @@ public class SceneChanger : MonoBehaviour
     public void TriggerGameOver()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(victoryScene);
+        SceneManager.LoadScene(gameOverScene);
     }
 
     public void TriggerVictory()
