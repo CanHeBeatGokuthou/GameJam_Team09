@@ -27,6 +27,12 @@ public class Dialogue : MonoBehaviour
 
     void OnMouseDown() {
         if (DialogueBox.activeInHierarchy) return;
+        if (Person == "Scientist") if (Scientist.dialogueExhausted) { return; }
+        else if (Person == "Singer") if (Singer.dialogueExhausted) { return; }
+        else if (Person == "OldMan") if (OldMan.dialogueExhausted) { return; }
+        else if (Person == "Mafia") if (Mafia.dialogueExhausted) { return; }
+        else if (Person == "Drunk") if (Drunk.dialogueExhausted) { return; }
+        else Debug.Log("No such person found! Please check your spelling! (Trust unchanged)");
         DialogueBox.SetActive(true);
         activeDialogue = this;
         StartDialogue();
@@ -92,7 +98,19 @@ public class Dialogue : MonoBehaviour
             CheckForChoices();
         }
         else {
+            //Exit the dialogue box
             DialogueBox.SetActive(false);
+            if (Person == "Scientist") Scientist.dialogueExhausted = true;
+            else if (Person == "Singer") Singer.dialogueExhausted = true;
+            else if (Person == "OldMan") OldMan.dialogueExhausted = true;
+            else if (Person == "Mafia") { Mafia.dialogueExhausted = true; 
+            OldMan.secondDialogueAvailable = true;
+            Scientist.secondDialogueAvailable = true;
+            }
+            else if (Person == "Drunk") Drunk.dialogueExhausted = true;
+            else Debug.Log("No such person found! Please check your spelling! (Trust unchanged)");
+
+            if (OldMan.dialogueExhausted && Drunk.dialogueExhausted) Mafia.secondDialogueAvailable = true;
             return;
         }
     }
