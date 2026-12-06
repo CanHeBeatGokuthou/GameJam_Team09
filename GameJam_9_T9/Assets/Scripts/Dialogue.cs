@@ -28,6 +28,7 @@ public class Dialogue : MonoBehaviour
 
     void OnMouseDown()
     {
+        Debug.Log("A");
         if (DialogueBox.activeInHierarchy) return;
         _soundSystem?.Play();
         if (Person == "Scientist")
